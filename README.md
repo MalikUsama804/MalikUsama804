@@ -1,8 +1,8 @@
 <div align="center">
   
-  <h1>Hi there, I'm Malik Usama 👋</h1>
+  <h1>Hello, I'm Malik Usama 👋</h1>
   
-  <h3>Software Engineer | Frontend Developer | Final Year Student</h3>
+  <h3>Software Engineer | Frontend Developer</h3>
 
   <p>
     <a href="https://www.linkedin.com/in/usama-bin-ahmed-427ba12a6/" target="_blank">
@@ -11,12 +11,9 @@
     <a href="mailto:56340@students.riphah.edu.pk">
       <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
     </a>
-    <a href="https://github.com/MalikUsama804">
-      <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-    </a>
   </p>
 
-  <p><i>Building scalable web applications and exploring Artificial Intelligence.</i></p>
+  <p><i>Passionate about building clean, scalable, and user-friendly web applications.</i></p>
   
 </div>
 
@@ -24,12 +21,12 @@
 
 ### 👨‍💻 About Me
 
-I am a dedicated Software Engineering student at **Riphah International University** with a strong passion for technology and innovative solutions. I enjoy turning complex problems into simple, beautiful, and intuitive designs.
+I am a dedicated Software Engineer with a strong passion for technology and innovative solutions. I enjoy turning complex problems into simple, beautiful, and intuitive designs.
 
-- 🔭 I’m currently working on my **Final Year Project (FYP): MedSync** (A comprehensive Healthcare Platform).
-- 🌱 I’m currently expanding my knowledge in **Full-Stack Development & AI Integrations**.
+- 🌱 I’m currently exploring **Full-Stack Development & AI Integrations**.
 - 💬 Ask me about **React.js, JavaScript, C++, or System Design**.
-- 🎯 **Goal:** To contribute to impactful tech projects and grow as a professional developer.
+- 🎯 **Goal:** To contribute to impactful tech projects and continuously grow as a professional developer.
+- 📫 How to reach me: **56340@students.riphah.edu.pk**
 
 ---
 
@@ -54,20 +51,20 @@ I am a dedicated Software Engineering student at **Riphah International Universi
 <table>
   <tr>
     <td width="50%">
-      <h3 align="center">MedSync (FYP)</h3>
-      <p align="center">A comprehensive healthcare platform connecting patients, doctors, and admin.</p>
+      <h3 align="center">Smart RAM Monitor</h3>
+      <p align="center">A C++ based system utility designed to monitor and auto-clean RAM for optimal system performance.</p>
       <p align="center">
-        <a href="https://github.com/MalikUsama804/FYP-Project">
+        <a href="https://github.com/MalikUsama804/Smart-RAM-Monitor-Auto-Cleaner">
           <img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Project" />
         </a>
       </p>
     </td>
     <td width="50%">
-      <h3 align="center">Smart RAM Monitor</h3>
-      <p align="center">A C++ based system utility to monitor and auto-clean RAM for optimal performance.</p>
+      <h3 align="center">More Coming Soon...</h3>
+      <p align="center">I am continuously working on new and exciting projects. Stay tuned for updates!</p>
       <p align="center">
-        <a href="https://github.com/MalikUsama804/Smart-RAM-Monitor-Auto-Cleaner">
-          <img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github&logoColor=white" alt="View Project" />
+        <a href="https://github.com/MalikUsama804?tab=repositories">
+          <img src="https://img.shields.io/badge/Explore_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
         </a>
       </p>
     </td>
